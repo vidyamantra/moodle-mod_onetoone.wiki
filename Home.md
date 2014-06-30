@@ -19,7 +19,7 @@ At below figure, we have created some objects by using line and triangle, The tr
 
 At scene 2, we have rotated the triangle by selecting this object, before this we had to choose "Select Tool"
 
-At scene 3, You can see, we did adjustment triangle in uncompleted figure by drag/drop.
+At scene 3, You can see, we did adjustment the triangle in uncompleted figure by drag/drop.
 
 <img src="https://raw.githubusercontent.com/bogatisuman/vcan/master/finalImages/Screenshot-25.png" width="700" height="700" />
 
@@ -45,6 +45,6 @@ The window of student shows audio/video feature without "Toolbar".
 
 ## **Video with enlarge size**
 
-This figure shows we can enlarge the the video size by dragging through top left corner of video.
+This figure shows we can enlarge the the video size by dragging top left corner of video.
 
 <img src="https://raw.githubusercontent.com/bogatisuman/vcan/master/finalImages/Screenshot-32.png" width="700" height="700" />
