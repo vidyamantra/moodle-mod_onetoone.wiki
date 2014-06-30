@@ -48,3 +48,6 @@ The window of student shows audio/video feature without "Toolbar".
 This figure shows we can enlarge the the video size by dragging top left corner of video.
 
 <img src="https://raw.githubusercontent.com/bogatisuman/vcan/master/finalImages/Screenshot-32.png" width="700" height="700" />
+
+
+For dependency and installation please read content of "Readme.md" by [Readme.md](https://github.com/vidyamantra/moodle-mod_onetoone/) 
