@@ -7,7 +7,7 @@ Teacher can make/edit the session, During that session instructor may teach to s
 
 ## **Create various objects**
 
-By using the whiteboard teacher can draw various objects, at the same time teacher and student are able to do audio/video conversation.
+By using the whiteboard teacher can draw various objects like rectangle, triangle, circle, line, text, and free drawing.  At the same time teacher and student are able to do audio/video conversation.
 
 Here we made the simple algorithm by using various objects
 
@@ -15,9 +15,9 @@ Here we made the simple algorithm by using various objects
 
 
 ## **Drag/Drop and Rotate**
-At below figure, we have created some objects by using line and triangle, The triangle object is being rotated and dragged/dropped, Like 
+At below figure, we have created some objects by using line and triangle, The triangle object is being rotated and dragged/dropped, like:- 
 
-At scene 2, we have rotated the triangle by selecting this object, before this we had to choose "Select Tool"
+At scene 2, We have rotated the triangle by selecting this object, before this we had to choose "Select Tool"
 
 At scene 3, You can see, we did adjustment the triangle in uncompleted figure by drag/drop.
 
@@ -47,7 +47,16 @@ The window of student shows audio/video feature without "Toolbar".
 
 This figure shows we can enlarge the the video size by dragging top left corner of video.
 
+For documentation about dependency and installation, please read the content of "Readme.md" by [Readme.md](https://github.com/vidyamantra/moodle-mod_onetoone/) 
+
 <img src="https://raw.githubusercontent.com/bogatisuman/vcan/master/finalImages/Screenshot-32.png" width="700" height="700" />
 
 
-For dependency and installation please read content of "Readme.md" by [Readme.md](https://github.com/vidyamantra/moodle-mod_onetoone/) 
+
+
+## **Virtual Window**
+Red dashed line in this figure shows the window's size of other connected user. 
+
+If teacher has bigger window than student, then instructor can draw the objects inside the boundary that student has able to see them.
+
+<img src="https://raw.githubusercontent.com/bogatisuman/vcan/master/finalImages/virtualWindow.png" width="700" height="700" />
