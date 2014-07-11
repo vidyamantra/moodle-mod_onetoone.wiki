@@ -11,3 +11,5 @@
 * The drawn objects would not be destroy when the page would refresh.
 * User may re-size and minimize/maximize the video.
 
+## 1.0.2 (20140711)
+* Fixed the override problem when teacher and student do use 'onetoone' into same browser.
