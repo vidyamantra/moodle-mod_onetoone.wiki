@@ -235,4 +235,4 @@ There is indicating various settings in Figure 15.
 
 The both option available only when the moodle debugger is on, 
 
-You can found [Debugging process.](http://docs.moodle.org/22/en/Debugging) in moodle.
+You can find [Debugging process.](http://docs.moodle.org/22/en/Debugging) in moodle.
